@@ -20,6 +20,8 @@
 # 関連ページ
 
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
+- [プログラム演習の授業内容](https://github.com/dsuz/programming-exercise-2021/wiki)
+- [Unity（ゲーム制作Ⅰ）の授業内容](https://github.com/dsuz/csharp-2021/wiki)
 
 # 参考文献
 
