@@ -23,7 +23,8 @@
 - [プログラム演習の授業内容](https://github.com/dsuz/programming-exercise-2021/wiki)
 - [Unity（ゲーム制作Ⅰ）の授業内容](https://github.com/dsuz/csharp-2021/wiki)
 
-# 参考文献
+# 参考資料
 
-- 独習C# 新版
-- 確かな力が身につくC#「超」入門 第2版
+- 書籍
+  - 独習C# 新版
+  - 確かな力が身につくC#「超」入門 第2版
