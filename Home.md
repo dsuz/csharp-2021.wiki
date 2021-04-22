@@ -1,4 +1,6 @@
-# 第１ターム
+# C#（言語）
+
+## 第１ターム
 
 - [[1st-week]] - C# の基本文法（変数、型、演算子）
 - 2nd-week - 制御構文 - 条件判定 (if)、繰り返し (for, while)、配列
@@ -7,7 +9,7 @@
 - 5th-week - クラス
 - 6th-week - クラスライブラリの使い方
 
-# 第２ターム
+## 第２ターム
 
 - 1st-week - オブジェクト指向プログラミング - カプセル化、プロパティ
 - 2nd-week - オブジェクト指向プログラミング - 継承、多態性
@@ -17,13 +19,13 @@
 - 6th-week - デリゲート
 - 7th-week - イベント駆動型モデル
 
-# 関連ページ
+## 関連ページ
 
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
 - [プログラム演習の授業内容](https://github.com/dsuz/programming-exercise-2021/wiki)
 - [Unity（ゲーム制作Ⅰ）の授業内容](https://github.com/dsuz/unity-game-dev1-1st-term-2021/wiki)
 
-# 参考資料
+## 参考資料
 
 - 書籍
   - 独習C# 新版
