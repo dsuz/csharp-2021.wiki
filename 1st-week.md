@@ -29,7 +29,7 @@ Visual Studio から新しいプロジェクト（C# のコンソール アプ�
   - 第2章 C# の基本
   - 第3章 演算子
 
-# 課題
+# 課題（23点）
 
 課題の内容: [paiza ラーニングの C# 入門編](https://paiza.jp/works/cs/primer) の [C#入門編1: プログラミングを学ぶ](https://paiza.jp/works/cs/primer/beginner-cs1) の全ての演習問題（23 問）に正答する。演習に正答できればチャプターを受講する必要はない。
 
