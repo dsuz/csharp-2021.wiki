@@ -10,7 +10,7 @@
 # 準備
 
 1. [CSharp1-1-2.zip](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-1-2.zip) をダウンロードし、展開する
-2. 展開したら .sln ファイルを Visual Studio で開く
+2. 展開した .sln ファイルを Visual Studio で開く
    - **注: zip ファイルは必ず展開すること。** 圧縮フォルダの中にある .sln ファイルを開いても正しく動作しません。
 3. ソリューション エクスプローラーの Program.cs をダブルクリックして、[ソースコード](https://github.com/dsuz/csharp-2021/blob/master/CSharp1-1-2/CSharp1-1-2/Program.cs)を表示する
 4. ソースコードが表示されたら、F5 を押して、実行できることを確認しておくこと
