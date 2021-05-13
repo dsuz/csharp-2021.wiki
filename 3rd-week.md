@@ -63,7 +63,7 @@
 
 ## 課題2（8~11点）
 
-[paiza ラーニングの C# 入門編](https://paiza.jp/works/cs/primer) の [C#入門編6: メソッドを理解しよう](https://paiza.jp/works/cs/primer/beginner-cs6) の **02, 03, 04, 05, 06** の演習問題（8⃣ 問）に正答する。その他の問題も正答していれば加点する。演習に正答できればチャプターを受講する必要はない。
+[paiza ラーニングの C# 入門編](https://paiza.jp/works/cs/primer) の [C#入門編6: メソッドを理解しよう](https://paiza.jp/works/cs/primer/beginner-cs6) の **02, 03, 04, 05, 06** の演習問題（8 問）に正答する。その他の問題も正答していれば加点する。演習に正答できればチャプターを受講する必要はない。
 
 課題の期限: 次回の授業開始時まで
 
