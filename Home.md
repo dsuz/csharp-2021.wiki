@@ -16,8 +16,8 @@
 - [[2nd-term-3rd-week]] - コレクション
 - [[2nd-term-4th-week]] - ジェネリック メソッド
 - [[2nd-term-5th-week]] - LINQ
-- [[6th-week]] - 匿名メソッド、ラムダ式
-- [[7th-week]] - 拡張メソッド
+- [[2nd-term-6th-week]] - 匿名メソッド、ラムダ式
+- [[2nd-term-7th-week]] - 拡張メソッド
 
 ## 関連ページ
 
