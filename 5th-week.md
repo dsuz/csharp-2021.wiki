@@ -140,13 +140,11 @@ Visual Studio のオートコンプリート（自動補完）機能を有効に
 
 一覧が表示されている時には、カーソルキーの上下で一覧から項目を選び、TAB キーで確定します。
 
-![](https://user-images.githubusercontent.com/4126881/119267937-a141ed00-bc2b-11eb-8777-df5eee07bf16.gif)
-
-![](https://user-images.githubusercontent.com/4126881/119267938-a43cdd80-bc2b-11eb-8019-cd4d2f11e420.gif)
-
-![](https://user-images.githubusercontent.com/4126881/119267940-a4d57400-bc2b-11eb-846a-32288a7e175c.gif)
-
-![](https://user-images.githubusercontent.com/4126881/119268853-c0427e00-bc2f-11eb-819d-18c64cbd31d7.gif)
+| ![](https://user-images.githubusercontent.com/4126881/119267937-a141ed00-bc2b-11eb-8777-df5eee07bf16.gif) |
+| ------------------------------------------------------------ |
+| ![](https://user-images.githubusercontent.com/4126881/119267938-a43cdd80-bc2b-11eb-8019-cd4d2f11e420.gif) |
+| ![](https://user-images.githubusercontent.com/4126881/119267940-a4d57400-bc2b-11eb-846a-32288a7e175c.gif) |
+| ![](https://user-images.githubusercontent.com/4126881/119268853-c0427e00-bc2f-11eb-819d-18c64cbd31d7.gif) |
 
 #  参照
 
