@@ -51,7 +51,7 @@
   - 4.1 条件分岐
   - インデント → 索引の項目「入れ子」を参照
 
-## 課題
+## 課題（4点）
 
 [問題集](https://paiza.jp/works/mondai) から C＃ を選んで「条件分岐メニュー」に入り、問題「[STEP: 1 単純な条件分岐](https://paiza.jp/works/mondai/conditions_branch/conditions_branch__simple_step1)」「[STEP: 2 数値の分岐](https://paiza.jp/works/mondai/conditions_branch/conditions_branch__simple_step2)」に正答せよ。
 
