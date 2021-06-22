@@ -72,9 +72,9 @@ Unity で最低限必要な関数、変数、クラス、メンバ変数、メ�
    - OnDestroy() 関数 - 自分自身が破棄された時に呼ばれる
    - **Destroy() 関数** - 引数に指定した GameObject を破棄する（自分自身を破棄したい時は Destroy(this.gameObject); と書く）
    - **Instantiate() 関数** - 引数に指定した GameObject（シーン上の GameObject もしくはプレハブ）を複製もしくは新たに生成する
-   - **GetComponent<T>() 関数** - T に指定したコンポーネントを取得する
-     - 単に GetComponent<T>() を呼び出すと、スクリプトが追加されている GameObject に追加されているコンポーネントを取得する
-     - 他の GameObject に追加されているコンポーネントを取得したい時は、(GameObject のインスタンス).GetComponent<T>() と書いて呼び出す
+   - **GetComponent\<T\>() 関数** - T に指定したコンポーネントを取得する
+     - 単に GetComponent\<T\>() を呼び出すと、スクリプトが追加されている GameObject に追加されているコンポーネントを取得する
+     - 他の GameObject に追加されているコンポーネントを取得したい時は、(GameObject のインスタンス).GetComponent\<T\>() と書いて呼び出す
 6. Unity でよく使われる**クラス** 3
    - GameObject クラス
      - **GameObject.Find() 関数** (static) - 引数に指定した名前の GameObject を検索して取得する
@@ -109,9 +109,9 @@ Unity が対応しているコントローラーは XInput 規格です。XInput
 
 - [Unity ユーザーマニュアル: Input Manager](https://docs.unity3d.com/ja/2019.4/Manual/class-InputManager.html)
 
-# GetComponent<T>() 関数 (Unity)
+# GetComponent\<T\>() 関数 (Unity)
 
-スクリプトに GetComponent<T>() と書いて関数を呼ぶと、そのスクリプトが追加されている GameObject に追加されているコンポーネント T を戻り値として返す。例えば、スクリプトから「そのスクリプトが追加されている GameObject に追加されている Rigidbody2D コンポーネント」を取得したい時は、次のように書く。
+スクリプトに GetComponent\<T\>() と書いて関数を呼ぶと、そのスクリプトが追加されている GameObject に追加されているコンポーネント T を戻り値として返す。例えば、スクリプトから「そのスクリプトが追加されている GameObject に追加されている Rigidbody2D コンポーネント」を取得したい時は、次のように書く。
 
 ```
 Rigidbody2d rb = GetComponent<Rigidbody2D>();
