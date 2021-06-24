@@ -13,7 +13,7 @@
 
 - [[2nd-term-1st-week]] - 復習（変数・制御構文・配列・関数）
 - [[2nd-term-2nd-week]] - 復習（オブジェクト指向とクラス）
-- [[2nd-term-3th-week]] - コレクション (List, Dictionary)
+- [[2nd-term-3th-week]] - 列挙型 (enum)、コレクション (List, Dictionary)
 - [[2nd-term-4rd-week]] - オブジェクト指向プログラミング - カプセル化、プロパティ
 - [[2nd-term-5th-week]] - オブジェクト指向プログラミング - 継承、多態性
 - [[2nd-term-6th-week]] - ジェネリック メソッド, LINQ
