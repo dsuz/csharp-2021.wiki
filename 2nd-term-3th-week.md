@@ -53,7 +53,7 @@ paiza の 問題「[STEP: 1 クラスの作成](https://paiza.jp/works/mondai/cl
   - enum
     - 9.3.1 列挙型の基本
     - 9.3.2 列挙型のさまざまな宣言
-    - 9.3.3 列挙型の招待
+    - 9.3.3 列挙型の正体
   - List → 6.2.1 List
   - Dictionary → 6.4.1 Dictionary
 
