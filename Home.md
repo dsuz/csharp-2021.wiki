@@ -16,8 +16,8 @@
 - [[2nd-term-3th-week]] - 列挙型 (enum)、コレクション (List, Dictionary)
 - [[2nd-term-4rd-week]] - オブジェクト指向プログラミング - カプセル化、プロパティ
 - [[2nd-term-5th-week]] - オブジェクト指向プログラミング - 継承、多態性
-- [[2nd-term-6th-week]] - ジェネリック メソッド, LINQ
-- [[2nd-term-7th-week]] - 匿名メソッド、ラムダ式
+- [[2nd-term-6th-week]] - ジェネリック メソッド、アルゴリズム入門
+- [[2nd-term-7th-week]] - 匿名メソッド、ラムダ式、LINQ
 
 ## 関連ページ
 
