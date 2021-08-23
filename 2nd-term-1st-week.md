@@ -25,7 +25,7 @@
   - var → 2.2.7 型推論
   - null → 2.5.2 null 値
 
-## 課題
+## 課題（4点）
 
 [問題集](https://paiza.jp/works/mondai) から C＃ を選んで「算術・代入演算メニュー」に入り、FINAL問題「[累乗 2](https://paiza.jp/works/mondai/arithmetic_substitution_op/arithmetic_substitution_op__arithmetic_step6)」「[代入演算 4](https://paiza.jp/works/mondai/arithmetic_substitution_op/arithmetic_substitution_op__substitution_step4)」に正答せよ。
 
