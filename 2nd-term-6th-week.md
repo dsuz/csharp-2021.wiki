@@ -56,7 +56,7 @@
 
 2 ~ n-1 のうちどれか一つででも割り切れたら n は素数ではない。2 ~ n-1 のすべてで割り切れなかったら n は素数である。と判定できる。
 
-# 課題
+# 課題（素数判定処理の改善）
 
 以下の課題を踏まえて PrimeNumber.cs を修正し、処理速度向上を図れ。処理速度を計るためには 524287 128456903 などの大きい素数を使うとよい。
 
@@ -68,6 +68,8 @@
 
 n が素数であるかどうかを判定するために、n の平方根より大きい整数で割る必要はない。
 
+# 課題（paiza の問題を解く）
+
 ## 課題 3（2点）
 
 paiza の [フィボナッチ数の問題](https://paiza.jp/works/mondai/array_primer/array_primer__fibo) に正答せよ。
@@ -75,4 +77,3 @@ paiza の [フィボナッチ数の問題](https://paiza.jp/works/mondai/array_p
 ## 課題 4（3点）
 
 paiza の [素数判定の問題](https://paiza.jp/works/mondai/a_rank_level_up_problems/a_rank_calculation_step3) に正答せよ。
-
