@@ -72,7 +72,7 @@ n が素数であるかどうかを判定するために、n の平方根より�
 
 paiza の [フィボナッチ数の問題](https://paiza.jp/works/mondai/array_primer/array_primer__fibo) に正答せよ。
 
-## 課題 4（３点）
+## 課題 4（3点）
 
 paiza の [素数判定の問題](https://paiza.jp/works/mondai/a_rank_level_up_problems/a_rank_calculation_step3) に正答せよ。
 
