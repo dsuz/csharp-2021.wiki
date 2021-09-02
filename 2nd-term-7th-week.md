@@ -63,7 +63,7 @@ Assets/_2-6 Interface/2 CardGame Basic/CardDeck シーンを実行し、カー�
 
 ![](https://user-images.githubusercontent.com/4126881/106385265-c5768580-6412-11eb-89e7-82536d95f426.png)
 
-Unity の <u>**EventSystem（名前空間 UnityEngine.EventSystems）にあるインターフェイスを利用して**</u>、以下の課題 1~3 を解決せよ。なお、UnityEngine.EventSystems 以下にあるインターフェイスの一覧は [Unity のマニュアル](https://docs.unity3d.com/ja/2018.4/ScriptReference/EventSystems.IBeginDragHandler.html) に載っている。左パネルにあるツリー上の目次 (ToC, Table of Contents) から見ることができる。
+Unity の <u>**EventSystem（名前空間 UnityEngine.EventSystems）にあるインターフェイスを利用して**</u>、以下の課題を解決せよ。なお、UnityEngine.EventSystems 以下にあるインターフェイスの一覧は [Unity のマニュアル](https://docs.unity3d.com/ja/2018.4/ScriptReference/EventSystems.IBeginDragHandler.html) に載っている。左パネルにあるツリー上の目次 (ToC, Table of Contents) から見ることができる。
 
 ## 課題 2（5点）
 
