@@ -20,10 +20,10 @@
 - [[2nd-term-7th-week]] - インターフェイスと実装、カードゲームの基本
 - [[ex1]] - 見やすいコードを書くために（コーディング規約の基本）
 
-## 第３ターム
-- [[3rd-term-1st-week]] - 匿名メソッド、ラムダ式、LINQ、デリゲート
-- [[3rd-term-2nd-week]] - デリゲート
-- [[3rd-term-3rd-week]] - イベント
+## 第３ターム A
+- [[3rd-term-1st-week]] - delegate, event, System.Action
+- [[3rd-term-2nd-week]] - 匿名メソッド、ラムダ式、LINQ
+- [[3rd-term-3rd-week]] - 
 - [[3rd-term-4th-week]]
 - [[3rd-term-5th-week]]
 - [[3rd-term-6th-week]]
