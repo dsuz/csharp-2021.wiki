@@ -1,10 +1,10 @@
 # 今回のテーマ
 
-入力を受け付けて何かをする。
+Unity で入力を受け付けて何かをする。
 
 # 準備
 
-[CSharp1-3-1B.unitypackage](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-3-1B.unitypackage) をダウンロードしてプロジェクトにインポートする。インポートしたら、以下の問題に解答せよ。
+[CSharp1-3-1B.unitypackage](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-3-1B.unitypackage) をダウンロードして Unity のプロジェクトにインポートする。インポートしたら、以下の問題に解答せよ。
 
 # 1 WASD（2D シューティング）
 
