@@ -32,7 +32,7 @@
 ## 第３ターム B
 - [[3rd-term-1st-week-b]] - 入力を受け付ける
 - [[3rd-term-2nd-week-b]] - トラブルシューティング、タイマー処理、不要なオブジェクトの破棄
-- [[3rd-term-3rd-week-b]] - 
+- [[3rd-term-3rd-week-b]] - ジャンプ処理、継承
 - [[3rd-term-4th-week-b]] - 
 - [[3rd-term-5th-week-b]] - 
 - [[3rd-term-6th-week-b]] - 
