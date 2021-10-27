@@ -2,10 +2,11 @@
 
 1. デリゲート（委任）
 2. event
-3. Action (System.Action)
+3. Action (System.Action), Func (System.Func)
 
 # 準備
 1. [CSharp1-3-1.unitypackage](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-3-1.unitypackage) をダウンロードして Unity のプロジェクトにインポートする
+2. Cinemachine パッケージをプロジェクトに追加する（既に入っているならこれは必要ない）
 
 # デリゲート
 
@@ -162,6 +163,12 @@ public event Action<int, string, ... , Tn> OnGameOver;
 
 ゲームプログラミングでは、マネージャーから「何かが起きた時（イベント）」に「たくさんの GameObject」に対して命令をしたい事がよくあり、event と System.Action を組み合わせるパターンはよく使う。
 
+## System.Func
+
+System.Action と System.Func の違いは、Action は引数なしだが、Func は引数があり、その型を含んでいる、という点である。System.Func はこの次に扱う「ラムダ式」で頻繁に使われる。
+
+System.Action<T0, T1, T2, ...> の Tn は全て「引数の型」だが、System.Func<T0, T1, T2, ..., Tn, **TResult**> については「Tn は引数の型で、**TResult は戻り値の型」**というルールを覚えておくこと。
+
 ## 参考資料
 
 - 独習 C#
@@ -189,3 +196,11 @@ RougueLikeTurnBasedGridMovement シーンに手を加えて、以下のように
 # その他
 
 System.Action とまったく同じ機能を持った UnityEngine.Events.UnityAction というデリゲートがある。この２つは機能的な違いはないので、どちらを使ってもよい。
+
+# キーワード
+
+1. [delegate](https://docs.microsoft.com/ja-jp/dotnet/csharp/programming-guide/delegates/)
+2. [マルチキャスト デリゲート](https://docs.microsoft.com/ja-jp/dotnet/csharp/programming-guide/delegates/how-to-combine-delegates-multicast-delegates)
+3. [event キーワード](https://docs.microsoft.com/ja-jp/dotnet/csharp/language-reference/keywords/event)
+4. [System.Action](https://docs.microsoft.com/ja-jp/dotnet/api/system.action)
+5. [System.Func](https://docs.microsoft.com/ja-jp/dotnet/api/system.func-2)
