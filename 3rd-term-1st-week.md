@@ -66,12 +66,12 @@ MyDelegateMethod dm = default;
 
 void Method1(int i)	// 引数あり
 {
-	Debug.Log(i);
+    Debug.Log(i);
 }
 
 void Start()
 {
-	dm += Method1;	// 引数なしのデリゲート型に引数ありのメソッドを入れようとしている（コンパイル エラーになる）
+    dm += Method1;	// 引数なしのデリゲート型に引数ありのメソッドを入れようとしている（コンパイル エラーになる）
 }
 ```
 
@@ -204,3 +204,4 @@ System.Action とまったく同じ機能を持った UnityEngine.Events.UnityAc
 3. [event キーワード](https://docs.microsoft.com/ja-jp/dotnet/csharp/language-reference/keywords/event)
 4. [System.Action](https://docs.microsoft.com/ja-jp/dotnet/api/system.action)
 5. [System.Func](https://docs.microsoft.com/ja-jp/dotnet/api/system.func-2)
+
