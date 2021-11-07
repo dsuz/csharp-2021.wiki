@@ -22,7 +22,7 @@
 
 ## 第３ターム A
 - [[3rd-term-1st-week]] - delegate, event, System.Action
-- [[3rd-term-2nd-week]] - 匿名メソッド、ラムダ式、LINQ
+- [[3rd-term-2nd-week]] - 匿名メソッド、ラムダ式、Linq
 - [[3rd-term-3rd-week]] - （Linq 以外の）ラムダ式の活用例
 - [[3rd-term-4th-week]] - シングルトン パターン
 - [[3rd-term-5th-week]] - ジェネリクス、値渡しと参照渡し
