@@ -65,6 +65,8 @@ static class Vector3Extensions
 
 （※2）Vector3 クラスには、2点間の距離を求める static メソッド Distance() は既にある。
 
+実際は拡張メソッドは既に使っている。例えば、Linq は既存のクラスに追加された拡張メソッドである。DOTween は Transform, Rigidbody, Camera, Light, Material 等に拡張メソッドを追加している。
+
 # 参考資料
 
 - 例外処理 (try, catch)
