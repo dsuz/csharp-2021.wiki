@@ -35,7 +35,7 @@
 - [[3rd-term-3rd-week-b]] - ジャンプ処理、継承
 - [[3rd-term-4th-week-b]] - 2D プラットフォーマー
 - [[3rd-term-5th-week-b]] - 値と参照
-- [[3rd-term-6th-week-b]] - 
+- [[3rd-term-6th-week-b]] - ２段ジャンプ、敵のロックオン
 - [[3rd-term-7th-week-b]] - 
 
 ## 第４ターム
