@@ -26,8 +26,8 @@
 - [[3rd-term-3rd-week]] - （Linq 以外の）ラムダ式の活用例
 - [[3rd-term-4th-week]] - シングルトン パターン
 - [[3rd-term-5th-week]] - 例外処理、using を使ったリソース管理、拡張メソッド
-- [[3rd-term-6th-week]] - ジェネリクス、値渡しと参照渡し
-- [[3rd-term-7th-week]] - 演算子や比較を定義する
+- [[3rd-term-6th-week]] - 演算子や比較、独自の文字列表現を定義する
+- [[3rd-term-7th-week]] - ジェネリクス、値渡しと参照渡し
 
 ## 第３ターム B
 - [[3rd-term-1st-week-b]] - 入力を受け付ける
