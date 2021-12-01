@@ -36,7 +36,15 @@ IComparable インターフェイスを継承して CompareTo メソッドを実
 
 [Classes3_6.cs:41](https://github.com/dsuz/csharp-2021/blob/d5be20959c41a8d3603cc2212256d8a34a90a153/CSharp/Assets/_3-6%20Compare%20and%20Overload%20Operator/Classes3_6.cs#L41) で、受け取った object を Gear にキャストしていますが、「キャストができない場合はどうするのか」という疑問が生まれるかもしれません。大丈夫です。これはソートする時に使われ、List や配列は同じ型の要素しか持てないため、そのようなケースはありません。
 
-しかし、プログラミングとして正確に書きたい場合は、IComparable の代わりに IComparable<T> を使うとよいでしょう。今回の場合は IComparable<Gear> になります。そうすれば CompareTo メソッドの引数の型は Gear となり、若干コードは書きやすくなるでしょう。
+しかし、プログラミングとして正確に書きたい場合は、IComparable の代わりに 
+```
+IComparable<T>
+```
+を使うとよいでしょう。今回の場合は
+```
+IComparable<Gear>
+```
+になります。そうすれば CompareTo メソッドの引数の型は Gear となり、若干コードは書きやすくなるでしょう。
 
 # 演算子のオーバーロード
 
