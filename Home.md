@@ -27,7 +27,6 @@
 - [[3rd-term-4th-week]] - シングルトン パターン
 - [[3rd-term-5th-week]] - 例外処理、using を使ったリソース管理、拡張メソッド
 - [[3rd-term-6th-week]] - 演算子や比較、独自の文字列表現を定義する
-- [[3rd-term-7th-week]] - ジェネリクス、値渡しと参照渡し
 
 ## 第３ターム B
 - [[3rd-term-1st-week-b]] - 入力を受け付ける
@@ -36,16 +35,24 @@
 - [[3rd-term-4th-week-b]] - 2D プラットフォーマー
 - [[3rd-term-5th-week-b]] - 値と参照
 - [[3rd-term-6th-week-b]] - ２段ジャンプ、敵のロックオン
-- [[3rd-term-7th-week-b]] - 
 
 ## 第４ターム
-- [[4th-term-1st-week]]
+- [[4th-term-1st-week]] - ジェネリクス、値渡しと参照渡し
 - [[4th-term-2nd-week]]
 - [[4th-term-3rd-week]]
 - [[4th-term-4th-week]]
 - [[4th-term-5th-week]]
 - [[4th-term-6th-week]]
 - [[4th-term-7th-week]]
+
+## 第４ターム B
+- [[4th-term-1st-week-b]] - 
+- [[4th-term-2nd-week-b]]
+- [[4th-term-3rd-week-b]]
+- [[4th-term-4th-week-b]]
+- [[4th-term-5th-week-b]]
+- [[4th-term-6th-week-b]]
+- [[4th-term-7th-week-b]]
 
 ## 関連ページ
 
