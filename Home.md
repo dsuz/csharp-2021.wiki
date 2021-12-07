@@ -37,7 +37,7 @@
 - [[3rd-term-6th-week-b]] - ２段ジャンプ、敵のロックオン
 
 ## 第４ターム
-- [[4th-term-1st-week]] - ジェネリクス、値渡しと参照渡し
+- [[4th-term-1st-week]] - 
 - [[4th-term-2nd-week]] - 
 - [[4th-term-3rd-week]] - 
 - [[4th-term-4th-week]] - 
