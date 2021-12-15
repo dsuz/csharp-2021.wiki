@@ -38,7 +38,7 @@
 
 ## 第４ターム
 - [[4th-term-1st-week]] - ジェネリック、パーシャル、async/await
-- [[4th-term-2nd-week]] - 
+- [[4th-term-2nd-week]] - UnityEvent 活用法
 - [[4th-term-3rd-week]] - 
 - [[4th-term-4th-week]] - 
 - [[4th-term-5th-week]] - 
