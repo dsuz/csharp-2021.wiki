@@ -40,7 +40,7 @@
 - [[4th-term-1st-week]] - ジェネリック、パーシャル、async/await
 - [[4th-term-2nd-week]] - UnityEvent 活用法
 - [[4th-term-3rd-week]] - Aizu Online Judge (AOJ) を使う
-- [[4th-term-4th-week]] - 
+- [[4th-term-4th-week]] - デストラクター、属性、条件付きブレークポイント
 - [[4th-term-5th-week]] - 
 - [[4th-term-6th-week]] - 
 
