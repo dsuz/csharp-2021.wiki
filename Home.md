@@ -42,7 +42,7 @@
 - [[4th-term-3rd-week]] - Aizu Online Judge (AOJ) を使う
 - [[4th-term-4th-week]] - デストラクター、属性、条件付きブレークポイント
 - [[4th-term-5th-week]] - タプル、アップ・ダウンキャスト、ボクシング、プリプロセッサ ディレクティブ（プラットフォーム依存コンパイル）
-- [[4th-term-6th-week]] - 
+- [[4th-term-6th-week]] - イテレーター
 
 ## 第４ターム B
 - [[4th-term-1st-week-b]] - UnityEvent を使ったエンジン活用プログラミング
