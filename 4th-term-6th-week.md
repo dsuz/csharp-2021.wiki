@@ -32,4 +32,6 @@ Unity のコルーチンはこのような処理（Update() ごとの MoveNext()
 
 [IEnumerable](https://docs.microsoft.com/ja-jp/dotnet/api/system.collections.ienumerable) は反復処理をサポートする列挙子を公開するインターフェイスである。というと難しいが、この型の値を foreach ループの in の後ろに置くことで、次の yield return まで処理を実行し、最後まで処理が終わったらループを抜けるという処理を書ける。
 
+## Collection との関係
+
 foreach ループの in の後ろには、配列・List・Dictionary 等の Collection を置くことができる。この事は言い換えると、「in の後ろには IEnumerable インターフェイスを実装した型の値を置くことができる。Collection は IEnumerable を継承している。IEnumerable を継承していない型の値は in の後ろに置くことはできない。」ということである。
