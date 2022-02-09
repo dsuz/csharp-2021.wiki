@@ -77,7 +77,7 @@ GunEnemyController.Update () (at Assets/_4-2 UnityEvent/Scripts/GunEnemyControll
 
 以下の機能を追加せよ。
 
-- 5000 点おきにライフが 1 増える
+- 5000 点おきにライフが 1 増える。つまり、5000 点, 10000 点, 15000 点... を超えるたびにライフが 1 増える。
   - ライフが増えたら /Audio/1up を鳴らす
 
 ## 課題 5
