@@ -12,9 +12,10 @@
 # 参考
 
 1. [C# のコーディング規則(@microsoft.com)](https://docs.microsoft.com/ja-jp/dotnet/csharp/fundamentals/coding-style/coding-conventions)
-2. [名前付けのガイドライン(@microsoft.com)](https://docs.microsoft.com/ja-jp/dotnet/standard/design-guidelines/naming-guidelines)
-3. [C# CODING GUIDELINES(@qiita)](https://qiita.com/Ted-HM/items/67eddbe36b88bf2d441d)
-4. [リーダブルコード（目次）](https://www.oreilly.co.jp/books/9784873115658/#toc)
+1. [名前付けのガイドライン(@microsoft.com)](https://docs.microsoft.com/ja-jp/dotnet/standard/design-guidelines/naming-guidelines)
+1. [C# コーディングガイドライン＆プラクティス 2021](https://zenn.dev/sh1ch/articles/fbebbbe8018e32)
+1. [C# CODING GUIDELINES(@qiita)](https://qiita.com/Ted-HM/items/67eddbe36b88bf2d441d)
+1. [リーダブルコード（目次）](https://www.oreilly.co.jp/books/9784873115658/#toc)
 
 # Unity 的な規約の例
 
