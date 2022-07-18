@@ -6,7 +6,7 @@
    2. 素数判定（エラトステネスのふるい）
 
 # 準備
-1. [CSharp1-2-6.zip](https://github.com/dsuz/csharp-2021/raw/master/Files/CSharp1-2-6.zip) をダウンロードし、展開する
+1. [CSharp2-4.zip](https://github.com/dsuz/csharp-2022/raw/master/Files/CSharp2-4.zip) をダウンロードし、展開する
 2. 展開した .sln ファイルを Visual Studio で開く
    - 注: zip ファイルは必ず展開すること。 圧縮フォルダの中にある .sln ファイルを開いても正しく動作しません
 3. ソリューション エクスプローラーから GenericMethod プロジェクトの中にある GenericMethod.cs をダブルクリックしてソースコードを表示する
