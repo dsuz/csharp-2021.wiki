@@ -33,7 +33,7 @@ Unity で最低限必要な関数、変数、クラス、メンバ変数、メ�
      - Input.GetKey() 関数 (static) - 引数に指定されたキーが「押されている」か「押されていない」かを検出する（なるべく使わない方がよいが、やむを得ない場合は使ってもよい）
        - Input.GetKeyDown(), Input.GetKeyUp() も同様
 3. Unity でよく使われる**変数**
-   - **this.enabled** - スクリプトが追加されている GameObject のアクティブ/非アクティブの状態を取得もしくは設定する
+   - **this.enabled** - コンポーネントのアクティブ/非アクティブの状態を取得もしくは設定する
    - **this.gameObject** - スクリプトが追加されている GameObject を取得する（自分自身を Destroy する時に指定する）
    - **this.tag** - スクリプトが追加されている GameObject の Tag を取得もしくは設定する
    - **this.transform** - スクリプトが追加されている GameObject の Transform コンポーネントを取得もしくは設定する
